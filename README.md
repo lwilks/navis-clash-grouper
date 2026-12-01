@@ -8,7 +8,7 @@ A C# add-in for **Autodesk Navisworks Manage 2027**, with deterministic, distanc
 
 ## Screenshot
 
-![Spatial Clash Grouper in Navisworks Manage 2027 showing proximity settings and a preview of proposed clash groups](2026-12-01_15-48-09.png)
+![Spatial Clash Grouper in Navisworks Manage 2027 showing proximity settings and a preview of proposed clash groups](docs/images/spatial-clash-grouper.png)
 
 ## Features
 
