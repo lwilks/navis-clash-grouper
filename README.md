@@ -6,6 +6,10 @@ A C# add-in for **Autodesk Navisworks Manage 2027**, with deterministic, distanc
 
 **Verification:** The standalone tests passed on .NET Framework 4.8 and .NET 10. The maintainer confirmed production use and signed off on the [in-host acceptance checklist](docs/verification.md). Test on a disposable model copy before applying groups to your own project.
 
+## Screenshot
+
+![Spatial Clash Grouper in Navisworks Manage 2027 showing proximity settings and a preview of proposed clash groups](2026-12-01_15-48-09.png)
+
 ## Features
 
 - Select one or multiple existing Clash Detective tests; each test is clustered independently.
