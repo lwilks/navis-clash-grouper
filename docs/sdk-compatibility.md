@@ -40,13 +40,13 @@ Relevant extracted CHM filenames include `P_Autodesk_Navisworks_Api_Document_Uni
 
 `ClashGrouper\ClashGrouperUtils.cs` demonstrates `BeginTransaction`, a pre-edit test copy, explicit test restoration on cancellation, and mandatory `Commit`. Its group-by-cluster algorithm uses random cluster centres and multiple attempts, so it was not reused: this project's clustering must be deterministic and extent-bounded.
 
-## Runtime Verification Still Required
+## In-Host Verification
 
-Metadata inspection and compilation establish API availability, not operational fidelity. Before production use, complete `docs/verification.md` inside the installed Navisworks version, especially:
+Metadata inspection and compilation establish API availability, not operational fidelity. For v0.1.0, the maintainer confirmed production use and signed off on the separate [in-host acceptance checklist](verification.md), which covers:
 
 - Known-distance tests in metric, imperial, and mixed-source models to corroborate the documented coordinate-unit contract.
 - Native `TestsMove` behavior and preservation of statuses, comments, assignees, saved cameras, redlines, clipping, and other opaque viewpoint state.
 - Native Undo/Redo for multi-test batches, undo-disabled documents, and explicit test-copy recovery after partial writes.
 - WPF add-in loading, host threading, document events, save/reopen, and deployment dependency resolution.
 
-The adapter's runtime verification compares leaf GUIDs and scalar metadata, comments and assignee identities, centres, external-link scalar metadata, and viewpoint/redline presence. It also compares protected group trees and actual proposed-group membership. It does not serialize or reconstruct saved viewpoint payloads. No claim of complete runtime verification is made in this build.
+The adapter's runtime verification compares leaf GUIDs and scalar metadata, comments and assignee identities, centres, external-link scalar metadata, and viewpoint/redline presence. It also compares protected group trees and actual proposed-group membership. It does not serialize or reconstruct saved viewpoint payloads. Viewpoint fidelity is covered by the maintainer's in-host sign-off, not by the adapter's automated comparisons.

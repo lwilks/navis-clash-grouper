@@ -2,7 +2,9 @@
 
 A C# add-in for **Autodesk Navisworks Manage 2027**, with deterministic, distance-based spatial grouping of existing Clash Detective results and a mutation-free preview.
 
-**Status:** implemented and compiled against the locally installed 2027 assemblies. Standalone automated tests pass. Add-in loading, complete saved-viewpoint/redline preservation, known-distance model fixtures, and Undo/Redo still require in-host acceptance testing. Use a disposable model copy until the checklist in `docs/verification.md` is signed off.
+**Download:** [v0.1.0 for Navisworks Manage 2027 (Windows x64)](https://github.com/lwilks/navis-clash-grouper/releases/tag/v0.1.0). The binary ZIP includes both add-in DLLs and installation instructions; no build is required.
+
+**Verification:** The standalone tests passed on .NET Framework 4.8 and .NET 10. The maintainer confirmed production use and signed off on the [in-host acceptance checklist](docs/verification.md). Test on a disposable model copy before applying groups to your own project.
 
 ## Features
 
