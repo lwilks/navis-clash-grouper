@@ -1,0 +1,12 @@
+**/bin/
+**/obj/
+.vs/
+TestResults/
+artifacts/
+*.user
+*.suo
+
+# Local model files and binaries are not part of the source release.
+*.[nN][wW][cdfCDF]
+*.[dD][lL][lL]
+*.[pP][dD][bB]

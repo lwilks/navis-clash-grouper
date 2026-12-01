@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <PlatformTarget>x64</PlatformTarget>
+    <UseWPF>true</UseWPF>
+    <AssemblyName>SpatialClashGrouper.SCG</AssemblyName>
+    <NavisworksInstallDir Condition="'$(NavisworksInstallDir)' == ''">$(ProgramW6432)\Autodesk\Navisworks Manage 2027</NavisworksInstallDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\SpatialClashGrouper.Core\SpatialClashGrouper.Core.csproj" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="Autodesk.Navisworks.Api"><HintPath>$(NavisworksInstallDir)\Autodesk.Navisworks.Api.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Autodesk.Navisworks.Clash"><HintPath>$(NavisworksInstallDir)\Autodesk.Navisworks.Clash.dll</HintPath><Private>false</Private></Reference>
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
+  </ItemGroup>
+  <Target Name="VerifyNavisworksReferences" BeforeTargets="ResolveReferences">
+    <Error Condition="!Exists('$(NavisworksInstallDir)\Autodesk.Navisworks.Clash.dll')" Text="Navisworks Manage 2027 not found. Set NavisworksInstallDir to the 2027 installation directory." />
+  </Target>
+</Project>
